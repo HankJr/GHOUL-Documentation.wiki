@@ -1,1 +1,3 @@
-== Welcome to the GHOUL-Documentation wiki!
+== TEST GHOUL-Documentation wiki!
+
+There is no wiki yet...
